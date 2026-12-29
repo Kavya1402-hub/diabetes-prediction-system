@@ -1,6 +1,18 @@
 # AI and Blockchain-Based Diabetes Prediction System
 Student project. A screening estimate, not a diagnosis.
 
+## Two versions in this repository
+
+**Full application (root folder):** Django app with login, encrypted records,
+PDF reports and blockchain verification. Runs locally; see Setup below.
+
+**Online demo (`web/` folder):** [Try it here](https://diabetes-prediction-system-web.vercel.app/).
+A simplified, separate page with a random forest model. It has no login,
+reports, encryption or blockchain, so its results can differ from the full app.
+
+Both are learning projects, not medical tools. The full app's model missed
+about half of the diabetes cases in testing.
+
 ## Setup (Windows PowerShell, Python 3.12, Node 20+)
 ```powershell
 py -3.12 -m venv .venv; .\.venv\Scripts\Activate.ps1
