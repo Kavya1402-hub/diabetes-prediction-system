@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block body %}<h1 class="h3">Welcome, {{ name }}</h1>
+<div class="list-group"><a class="list-group-item" href="{% url 'predict' %}">New diabetes prediction</a>
+<a class="list-group-item" href="{% url 'history' %}">Prediction history</a>
+<a class="list-group-item" href="{% url 'reports' %}">Download reports</a></div>{% endblock %}

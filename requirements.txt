@@ -1,0 +1,11 @@
+Django==5.2.4
+scikit-learn==1.6.1
+numpy==2.2.1
+pandas==2.2.3
+joblib==1.4.2
+cryptography==44.0.1
+reportlab==4.2.5
+web3==7.6.0
+py-solc-x==2.0.3
+python-dotenv==1.0.1
+psycopg[binary]==3.2.3

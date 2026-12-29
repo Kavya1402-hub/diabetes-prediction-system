@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block body %}
+{% if state == "altered" %}<div class="alert alert-danger">Integrity warning: this record has been altered. Do not rely on it.</div>
+{% else %}<h1 class="h3">{{ d.result }}</h1><p>{{ name }}, {{ r.created|date:"j M Y" }}</p>
+<p>Estimated probability: <strong>{{ d.probability }}%</strong><br>Risk category: {{ d.risk }}<br>Blockchain status: {{ state }}</p>
+<p class="text-muted">A screening estimate, not a confirmed diagnosis. Please consult a medical professional.</p>
+<a class="btn btn-primary" href="{% url 'download' r.id %}">Download PDF report</a>{% endif %}
+<a class="btn btn-link" href="{% url 'dashboard' %}">Return to dashboard</a>{% endblock %}
